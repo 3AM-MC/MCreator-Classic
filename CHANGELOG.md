@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026.0-0.1.3.182-beta
+
+### Fixes
+- Fixed unreadable top menu text and the light toolbar background by using FlatLaf-compatible color values.
+- Restored the classic spiral icon for the Dimension mod element type.
+
 ## 2026.0-0.1.2.179-beta
 
 ### New Content
