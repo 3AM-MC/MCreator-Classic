@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026.0-0.1.5.209-beta
+
+### Changes
+- Refined all workspace action toolbar icons with thinner classic-style outlines and proportions closer to MCreator 1.8.1.
+
+### Fixes
+- Recreated the Edit mod element icon to match the classic rounded page-and-pencil artwork.
+- Fixed the Duplicate mod element icon so the front square covers the overlapping part of the back square.
+
 ## 2026.0-0.1.4.202-beta
 
 ### New Content
