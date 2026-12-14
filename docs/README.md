@@ -1,0 +1,45 @@
+# MCreator Classic
+
+MCreator Classic brings the visual style of MCreator 1.8.1 to modern MCreator.
+It combines light gray panels, dark tool chrome, lime green accents, classic
+icons, the old dark code editor palette, and classic Blockly colors.
+
+## Supported versions
+
+- MCreator 2026.1, 2026.2, and 2026.3
+- Java 25 for building from source
+
+## Build
+
+From the project root, run one of the following commands:
+
+```bash
+./gradlew clean build
+```
+
+```powershell
+.\gradlew.bat clean build
+```
+
+The plugin archive is written to `build/libs/mcreator_classic-2026.zip`.
+
+## Install
+
+1. Open MCreator and install the generated ZIP through its plugin manager, or
+   place the ZIP in the MCreator `plugins` directory.
+2. Restart MCreator if requested.
+3. Open Preferences, go to Themes, and select **MCreator Classic**.
+
+The theme has no configurable options. It makes no network requests at runtime.
+The Gradle wrapper downloads the Gradle distribution from the official public
+URL when a local distribution is not already cached.
+
+## Credits and license
+
+Created by LitQA and LinLing. Visual styling is based on the classic MCreator
+1.8.1 interface.
+
+Licensed under the Creative Commons Attribution-NonCommercial 4.0 International
+License. See the `LICENSE` file in the plugin archive for the license notice.
+
+Source: https://github.com/litQA/MCreator-Classic

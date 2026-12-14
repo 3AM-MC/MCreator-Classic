@@ -1,0 +1,20 @@
+plugins {
+    id "java"
+}
+
+def pluginJson = file("src/main/resources/plugin.json")
+def pluginMetadata = new groovy.json.JsonSlurper().parse(pluginJson)
+
+group = "net.litqa"
+version = pluginMetadata.info.version
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.named("jar") {
+    archiveFileName.set("mcreator_classic-2026.zip")
+    from("LICENSE")
+}
