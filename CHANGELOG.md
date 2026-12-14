@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.0-0.1.4.202-beta
+
+### New Content
+- Classic MCreator 1.8.1 workspace background images for the native theme background selector.
+- White line-art task icons for the run, debug, build, code regeneration, cancel, and export actions.
+
+### Changes
+- Run client and export actions use circular classic icons; run server keeps the original MCreator 1.8.1 server icon.
+- Debug, build, code regeneration, and cancel task actions use a unified white line-art style.
+
+### Fixes
+Fixed 0 bug(s).
+
 ## 2026.0-0.1.3.182-beta
 
 ### Fixes

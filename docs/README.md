@@ -2,7 +2,8 @@
 
 MCreator Classic brings the visual style of MCreator 1.8.1 to modern MCreator.
 It combines a dark gray workspace, classic toolbars, lime green accents, classic
-icons, the old dark code editor palette, and classic Blockly colors.
+icons, twelve classic workspace backgrounds, the old dark code editor palette,
+and classic Blockly colors.
 
 ## Supported versions
 
@@ -33,6 +34,12 @@ The plugin archive is written to `build/libs/mcreator_classic-2026.zip`.
 The theme has no configurable options. It makes no network requests at runtime.
 The Gradle wrapper downloads the Gradle distribution from the official public
 URL when a local distribution is not already cached.
+
+## Backgrounds
+
+The theme includes twelve background images from MCreator 1.8.1. MCreator picks
+one of the theme backgrounds at startup when Preferences > Background >
+Background source is set to `All` (the default) or `Current theme`.
 
 ## Credits and license
 
