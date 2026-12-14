@@ -1,5 +1,19 @@
 # Changelog
 
+## 2026.0-0.1.6.227-beta
+
+### Changes
+- Redrew the workspace action icons to match the classic MCreator 1.8.1 button style: thin square outer frames, sharp corners, and heavier interior strokes.
+- Replaced the workspace settings icon with a classic white gear.
+- Tuned the classic backgrounds to compensate for MCreator's automatic dark overlay, improving color and contrast.
+- Documented how to enable MCreator's built-in translucent background option for the Procedure editor.
+
+### Fixes
+- Fixed the Edit mod element icon to use the classic document, list, and pencil design.
+- Fixed the Duplicate mod element icon so the front square cleanly occludes the back square.
+- Fixed the Delete and Lock/Unlock icons to match the classic proportions and heavier filled arrows.
+- Changed the Cancel Task icon to red.
+
 ## 2026.0-0.1.5.209-beta
 
 ### Changes

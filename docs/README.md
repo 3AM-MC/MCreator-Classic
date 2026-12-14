@@ -37,9 +37,18 @@ URL when a local distribution is not already cached.
 
 ## Backgrounds
 
-The theme includes twelve background images from MCreator 1.8.1. MCreator picks
-one of the theme backgrounds at startup when Preferences > Background >
+The theme includes twelve background images from MCreator 1.8.1, tuned to keep
+their contrast and color after MCreator's automatic background overlay. MCreator
+picks one of the theme backgrounds at startup when Preferences > Background >
 Background source is set to `All` (the default) or `Current theme`.
+
+## Translucent Procedure canvas
+
+The Procedure editor only lets the UI background show through when MCreator's
+built-in preference is enabled. Open Preferences > Blockly and enable
+**Enable translucent background**, then reopen the Procedure editor. Keep the
+background source set to `All` or `Current theme` so a background image is
+active. This preference is off by default in MCreator and is not a theme option.
 
 ## Credits and license
 
