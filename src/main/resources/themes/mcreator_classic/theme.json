@@ -1,8 +1,8 @@
 {
   "name": "MCreator Classic",
-  "description": "Classic MCreator 1.8.1 styling with light gray panels, dark chrome, and lime green accents.",
+  "description": "Recreates the classic MCreator 1.8.1 dark gray workspace, classic toolbars, and lime green accents.",
   "credits": "Special thanks to Lin Ling for her sweet help on this project.",
-  "flatLafTheme": "FlatLightLaf",
+  "flatLafTheme": "FlatDarkLaf",
   "disableMCreatorOverrides": false,
   "flatLafOverrides": {
     "Component.arc": "0",
@@ -12,19 +12,19 @@
     "Component.accentColor": "0x93c54b",
     "Component.focusColor": "0x93c54b",
     "MenuBar.background": "0x323232",
-    "MenuBar.foreground": "0xe0e2e4",
+    "MenuBar.foreground": "0xf3f3f3",
     "MenuBar.selectionBackground": "0x93c54b",
     "MenuBar.selectionForeground": "0x1e1e1e",
     "ToolBar.background": "0x323232",
-    "ToolBar.foreground": "0xe0e2e4",
+    "ToolBar.foreground": "0xf3f3f3",
     "ToolBar.separatorColor": "0x505050"
   },
   "colorScheme": {
-    "backgroundColor": "0xeeeeee",
-    "altBackgroundColor": "0xd6d6d6",
-    "secondAltBackgroundColor": "0xf8f8f8",
-    "foregroundColor": "0x303030",
-    "altForegroundColor": "0x505050",
+    "backgroundColor": "0x323232",
+    "altBackgroundColor": "0x505050",
+    "secondAltBackgroundColor": "0x1e1e1e",
+    "foregroundColor": "0xf3f3f3",
+    "altForegroundColor": "0xc2c2c2",
     "interfaceAccentColor": "0x93c54b"
   }
 }

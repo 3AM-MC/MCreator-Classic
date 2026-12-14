@@ -1,7 +1,7 @@
 # MCreator Classic
 
 MCreator Classic brings the visual style of MCreator 1.8.1 to modern MCreator.
-It combines light gray panels, dark tool chrome, lime green accents, classic
+It combines a dark gray workspace, classic toolbars, lime green accents, classic
 icons, the old dark code editor palette, and classic Blockly colors.
 
 ## Supported versions

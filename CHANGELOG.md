@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026.0-0.1.2.179-beta
+
+### New Content
+- Added classic-style workspace action icons, including an icon for the modern duplicate action.
+
+### Changes
+- Switched the theme to the classic dark gray workspace palette with lime green accents.
+- Updated element type icons to the classic white line-art set and the classic blue portal icon for dimensions.
+
+### Fixes
+- Fixed workspace action icons falling back to dark default icons.
+- Fixed Procedure and Dimension element icons not matching the classic style.
+
 ## 2026.0-0.1.1.122-beta
 
 ### New Content
